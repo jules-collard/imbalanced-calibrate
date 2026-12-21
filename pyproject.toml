@@ -51,7 +51,7 @@ test = [
 ]
 lint = [
   # The version below should be aligned with the one of `.pre-commit-config.yaml`
-  "black==23.3.0",
+  "black==26.10.1",
   "pre-commit==3.7.1",
   "ruff>=0.5.3",
 ]
